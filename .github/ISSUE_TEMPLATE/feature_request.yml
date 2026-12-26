@@ -1,0 +1,36 @@
+name: Feature Request
+description: Suggest a new feature for the project.
+title: "[FEATURE]: "
+labels: ["enhancement"]
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to Be Solved
+      description: What problem should this feature solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How do you think the feature should work?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: What other solutions have you considered?
+    validations:
+      required: false
+
+  - type: textarea
+    id: benefits
+    attributes:
+      label: Expected Benefits and Impact
+      description: How will this feature improve the project?
+    validations:
+      required: true
